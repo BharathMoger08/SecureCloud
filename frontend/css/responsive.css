@@ -1,0 +1,25 @@
+/* responsive rules */
+@media (max-width: 1000px) {
+  .auth-shell {
+    grid-template-columns: 1fr;
+    max-width: 680px;
+  }
+  .hero {
+    order: 2;
+  }
+  .auth-card {
+    order: 1;
+  }
+}
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+  .auth-shell {
+    gap: 18px;
+  }
+  .qr-img {
+    width: 150px;
+    height: 150px;
+  }
+}

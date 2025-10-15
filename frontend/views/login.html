@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SecureCloud — Login</title>
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body class="auth-page">
+    <div class="auth-shell">
+      <div class="hero">
+        <img
+          src="../assets/images/logo.png"
+          class="app-logo"
+          alt="SecureCloud"
+        />
+        <h1>Welcome back</h1>
+        <p>Login to your secure storage.</p>
+      </div>
+
+      <div class="auth-card card">
+        <div class="auth-header">
+          <div>
+            <div class="auth-title">Sign in</div>
+            <div class="auth-sub">Use your account to access storage</div>
+          </div>
+        </div>
+
+        <form id="loginForm" class="col" autocomplete="off">
+          <label class="form-label">Email</label>
+          <input id="loginEmail" class="input" type="email" required />
+          <label class="form-label">Password</label>
+          <input id="loginPassword" class="input" type="password" required />
+          <div class="row mt-16">
+            <button type="submit" class="btn btn-primary">Sign in</button>
+            <a href="register.html" class="btn btn-ghost">Register</a>
+          </div>
+        </form>
+
+        <div class="auth-footer small text-muted mt-8">
+          <a href="#" class="link">Forgot password?</a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="../js/pages/login.js"></script>
+    <script type="module" src="../js/components/toast.js"></script>
+  </body>
+</html>

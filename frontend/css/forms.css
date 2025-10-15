@@ -1,0 +1,77 @@
+/* forms.css - layout for auth pages */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: linear-gradient(135deg, #f6fbff 0%, #eff7ff 100%);
+}
+
+.auth-shell {
+  width: 100%;
+  max-width: 980px;
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  gap: 30px;
+  align-items: center;
+}
+
+/* left hero */
+.hero {
+  padding: 34px;
+}
+.hero h1 {
+  font-size: 2.2rem;
+  margin: 0 0 8px 0;
+}
+.hero p {
+  color: #334155;
+  font-size: 1rem;
+  margin: 0 0 18px 0;
+}
+
+/* auth box */
+.auth-card {
+  padding: 26px;
+  border-radius: 16px;
+}
+
+/* compact */
+.auth-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.auth-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.auth-sub {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* form rows */
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+.form-row .col {
+  flex: 1;
+}
+
+/* small link text */
+.link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* footer small */
+.auth-footer {
+  margin-top: 18px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}

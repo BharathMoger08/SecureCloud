@@ -1,0 +1,55 @@
+# Core
+Django>=5.0
+djangorestframework
+django-filter
+django-cors-headers
+djangorestframework-simplejwt
+
+# Encryption & Security
+cryptography
+pyotp
+qrcode
+argon2-cffi
+python-dotenv
+django-environ
+django-axes
+
+# Utilities
+Pillow
+python-dateutil
+requests
+shortuuid
+humanfriendly
+
+# Documentation
+drf-spectacular
+drf-spectacular-sidecar
+
+# Dev & Debug
+django-extensions
+django-debug-toolbar
+ipython
+black
+flake8
+isort
+pre-commit
+
+# Security / Auditing
+bandit
+safety
+
+# Testing
+pytest
+pytest-django
+factory-boy
+faker
+coverage
+
+# Deployment
+gunicorn
+whitenoise
+psycopg2-binary
+
+# Optional Async Tasks
+celery
+redis

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SecureCloud — Files</title>
+
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/dashboard.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header id="navbar"></header>
+
+    <main class="dashboard-root">
+      <div class="dashboard-inner">
+        <section class="content-section">
+          <!-- Sidebar -->
+          <aside class="sidebar card">
+            <div class="sidebar-header">
+              <strong>Your Folders</strong>
+              <button id="create-folder-btn" class="btn btn-primary small">
+                + New Folder
+              </button>
+            </div>
+            <ul id="folder-tree" class="folder-list"></ul>
+          </aside>
+
+          <!-- File Viewer -->
+          <section class="file-viewer card">
+            <div
+              class="file-viewer-header row"
+              style="justify-content: space-between; align-items: center"
+            >
+              <h3 id="current-folder-name">All Files</h3>
+
+              <div class="row" style="gap: 10px">
+                <input
+                  id="search-input"
+                  class="input search-input"
+                  type="text"
+                  placeholder="Search files..."
+                />
+                <button id="upload-file-btn" class="btn btn-primary">
+                  Upload
+                </button>
+              </div>
+            </div>
+
+            <div class="file-table-wrap">
+              <table id="file-table" class="table">
+                <thead>
+                  <tr>
+                    <th>File Name</th>
+                    <th>Size</th>
+                    <th>Version</th>
+                    <th>Last Updated</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+              <div id="file-empty" class="text-muted center mt-16">
+                No files in this folder
+              </div>
+            </div>
+          </section>
+        </section>
+      </div>
+    </main>
+
+    <!-- Hidden file input -->
+    <input id="hidden-file-input" type="file" style="display: none" />
+
+    <!-- Scripts -->
+    <script type="module" src="../js/components/toast.js"></script>
+    <script type="module" src="../js/components/navbar.js"></script>
+    <script type="module" src="../js/pages/files.js"></script>
+  </body>
+</html>
